@@ -1,0 +1,44 @@
+body {
+  margin:0;
+  font-family:'Philosopher',serif;
+  background:#000;
+  color:#f5e6c8;
+  overflow:hidden;
+}
+
+canvas {
+  position:fixed; inset:0; z-index:-1;
+}
+
+#welcome, #mantra {
+  position:fixed; inset:0;
+  display:flex; flex-direction:column;
+  justify-content:center; align-items:center;
+  background:#000;
+  z-index:10;
+}
+
+#mantra { display:none; font-family:'Cinzel'; letter-spacing:10px; }
+
+#hub {
+  display:none;
+  text-align:center;
+  padding-top:100px;
+}
+
+.menu {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,150px);
+  gap:20px;
+  justify-content:center;
+}
+
+.menu div, button {
+  padding:15px;
+  border-radius:30px;
+  border:none;
+  background:linear-gradient(45deg,#cfa24a,#ffd700);
+  cursor:pointer;
+}
+
+#readMenu { display:none; margin-top:30px; }
